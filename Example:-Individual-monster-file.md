@@ -33,11 +33,13 @@ try {
 }
 ```
 
+The `export()` method returns a `Illuminate\Support\Collection` object, please refer to its [documentation](https://laravel.com/docs/5.2/collections). If you would prefer a JSON or an array response however, you may do as follows...
+
 ```php
-$response = $demon->exportJson(); // or $response = $demon->export()->toJson();
+$response = $demon->export()->toJson();
 ```
 ```php
-$response = $demon->exportArray(); // or $response = $demon->export()->toArray();
+$response = $demon->export()->toArray();
 ```
 
 #### Example output (JSON)
