@@ -12,14 +12,14 @@ new pandaac\Exporter\Parsers\Monster([
 ##### Defaults
 + **health** `true`
 + **look** `true`
-+ **targetchange** `true`
-+ **flags** `true`
-+ **attacks** `true`
-+ **defenses** `true`
-+ **elements** `true`
-+ **immunities** `true`
-+ **voices** `true`
-+ **summons** `true`
++ **targetchange** `false`
++ **flags** `false`
++ **attacks** `false`
++ **defenses** `false`
++ **elements** `false`
++ **immunities** `false`
++ **voices** `false`
++ **summons** `false`
 + **loot** `true`
 
 #### Example
@@ -50,7 +50,7 @@ $response = $demon->export()->toJson();
 $response = $demon->export()->toArray();
 ```
 
-#### Example output (JSON)
+#### Example output with all options enabled (JSON)
 ```json
 {
   "name": "Demon",
