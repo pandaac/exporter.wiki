@@ -1,6 +1,14 @@
 #### Options
 The parser implementation (`pandaac\Exporter\Parsers\Monster` in this case) accepts an array of options as its first parameter. By default they are as shown below, but you may pass either of them to change it.
 
+##### Syntax
+```php
+new pandaac\Exporter\Parsers\Monster([
+  'health' => false,
+  'loot' => false,
+])
+```
+
 ##### Defaults
 + **health** `true`
 + **look** `true`
