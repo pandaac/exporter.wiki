@@ -23,7 +23,7 @@ try {
 
   $monsters = new Exporter(
     './data/monster/monsters.xml',
-    new Monstesr
+    new Monsters
   );
 
   $response = $monsters->export();
