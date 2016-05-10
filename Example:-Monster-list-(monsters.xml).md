@@ -9,7 +9,8 @@ new pandaac\Exporter\Parsers\Monsters([
 ```
 
 ##### Defaults
-+ **recursion** `true` If recursion is enabled, it will fetch detailed information for each individual monster
++ **recursion** `true` 
+  - _If recursion is enabled, it will fetch detailed information for each individual monster_
 
 ##### Recursion options
 Please refer to the options of the [`pandaac\Exporter\Parsers\Monster` object](https://github.com/pandaac/exporter/wiki/Example:-Individual-monster-file#defaults).
