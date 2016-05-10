@@ -4,12 +4,12 @@ The parser implementation (`pandaac\Exporter\Parsers\Monsters` in this case) acc
 ##### Syntax
 ```php
 new pandaac\Exporter\Parsers\Monsters([
-  'recursion' => false,
+  'recursion' => true,
 ])
 ```
 
 ##### Defaults
-+ **recursion** `true` 
++ **recursion** `false` 
   - _If recursion is enabled, it will fetch detailed information for each individual monster_
 
 ##### Recursion options
@@ -66,7 +66,7 @@ $response = $monsters->export()->toArray();
 ]
 ```
 
-#### Example output with recursion enabled (JSON)
+#### Example output with recursion (& all recursion options) enabled (JSON)
 ```json
 [
   {
