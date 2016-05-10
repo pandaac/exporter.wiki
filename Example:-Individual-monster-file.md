@@ -367,3 +367,5 @@ $response = $demon->export()->toArray();
   ]
 }
 ```
+
+**Please note** that the comments provided in the loot array are merely guidelines and may be faulty.
