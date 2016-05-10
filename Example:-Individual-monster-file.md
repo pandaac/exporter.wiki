@@ -1,5 +1,5 @@
 #### Options
-The parser implementation (the `\pandaac\Exporter\Parsers\Monster` class in this case) accepts an array of options as its first parameter. By default they are as shown below, but you may pass either of them to change it.
+The parser implementation (the `pandaac\Exporter\Parsers\Monster` class in this case) accepts an array of options as its first parameter. By default they are as shown below, but you may pass either of them to change it.
 
 ##### Defaults
 + **health** `true`
