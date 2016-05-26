@@ -10,9 +10,9 @@ new pandaac\Exporter\Parsers\Items([
 
 ##### Defaults
 + **attributes** `false` 
-  - _If attributes is enabled, it will fetch available attributes for each item_
+  - _If attributes are enabled, it will fetch available attributes for each item_
 + **properties** `false`
-  - _If properties is enabled, it will also fetch available properties for each item attribute. Requires the `attributes` option to be enabled_
+  - _If properties are enabled, it will also fetch available properties for each item attribute. Requires the `attributes` option to be enabled_
 
 #### Example
 ```php
