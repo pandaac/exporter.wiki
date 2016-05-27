@@ -13,7 +13,7 @@ new pandaac\Exporter\Parsers\Monsters([
   - _If recursion is enabled, it will fetch detailed information for each individual monster_
 
 ##### Recursion options
-Please refer to the options of the [`pandaac\Exporter\Parsers\Monster` object](https://github.com/pandaac/exporter/wiki/Example:-Individual-monster-file#defaults).
+Please refer to the options of the [`pandaac\Exporter\Parsers\Monster` object](https://github.com/pandaac/exporter/wiki/Example:-Individual-monster-(e.g.-demon.xml)#defaults).
 
 #### Example
 ```php
