@@ -1,3 +1,9 @@
+> **DEPRECATED!**
+>
+> This wiki page has been deprecated and refers to version `1.0` of the project. Please refer to the main `README` for the latest documentation.
+
+---
+
 #### Options
 The parser implementation (`pandaac\Exporter\Parsers\Groups` in this case) has no options.
 
