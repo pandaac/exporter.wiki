@@ -1,3 +1,9 @@
+> **DEPRECATED!**
+>
+> This wiki page has been deprecated and refers to version `1.0` of the project. Please refer to the main `README` for the latest documentation.
+
+---
+
 #### Options
 The parser implementation (`pandaac\Exporter\Parsers\Vocations` in this case) accepts an array of options as its first parameter. By default they are as shown below, but you may pass either of them to change it.
 
